@@ -1,11 +1,13 @@
 # 🧱 BRICK BLASTER
 
+**▶️ [Play it live](https://tobeumunna.github.io/brick-blaster/)**
+
 A neon, retro-style brick-breaker that runs in your browser. The whole game (HTML, CSS and JavaScript) is in one file, `index.html`, with no dependencies, build step or image assets.
 
 ## Play
 
 - **Locally:** download `index.html` and open it in any modern browser.
-- **Online:** turn on GitHub Pages (Settings → Pages → deploy from the `main` branch) and play at `https://tobeumunna.github.io/brick-blaster/`.
+- **Online:** play at [tobeumunna.github.io/brick-blaster](https://tobeumunna.github.io/brick-blaster/).
 
 ## Controls
 
